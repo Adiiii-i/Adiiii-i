@@ -13,7 +13,7 @@ Final-year BCA student building backend services, LLM inference tools, and devel
 - **[mini-llm-engine](https://github.com/Adiiii-i/mini-llm-engine)** — Explicit two-phase prefill/decode KV-cache inference loop (`torch` / `transformers`), P50/P95/P99 latency & batch scaling CLI, and Tesla T4 GPU benchmark notebook.
 - **[ledra](https://github.com/Adiiii-i/ledra)** — Compliance workspace for Indian CAs combining deterministic GST/TDS/Form 3CD math, regex-based PII masking before LLM calls, and SvelteKit + PostgreSQL/Drizzle persistence.
 - **[skillify](https://github.com/Adiiii-i/skillify)** — Deterministic resume-to-JD scoring engine (`pdfplumber`, skill taxonomy matching, overlapping date merging, SQLite content-addressed cache) with a FastAPI + React UI.
-- **[Prepify](https://github.com/Adiiii-i/Prepify)** — Full-stack mock interview and PDF study assistant using FastAPI, ChromaDB, Groq, Vapi, and React.
+- **[prepify](https://github.com/Adiiii-i/prepify)** — Full-stack mock interview and PDF study assistant using FastAPI, ChromaDB, Groq, Vapi, and React.
 - **[AtherX](https://github.com/Adiiii-i/AtherX)** — Client-side AES-256-GCM encrypted ephemeral chat (Web Crypto API with URL-hash key sharing) over a stateless Node.js / Socket.IO relay.
 - **[VigilOS](https://github.com/Adiiii-i/VigilOS)** — Experimental YOLOv8 COCO hazardous-object and MediaPipe face-occlusion monitoring prototype with SQLite/CSV event logging.
 
