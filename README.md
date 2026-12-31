@@ -1,6 +1,6 @@
 # Aadi Pratap Singh
 
-Final-year BCA student working on backend services, LLM inference tooling, and open-source bug fixes in Python and TypeScript.
+Final-year BCA student working on backend services, LLM inference tooling, and open-source bug fixes in Python.
 
 ### Open-source PRs
 
