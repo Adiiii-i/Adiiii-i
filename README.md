@@ -17,8 +17,6 @@ Open (under review):
 - **[ledra](https://github.com/Adiiii-i/ledra)** — Compliance workspace for Indian CAs built with SvelteKit and PostgreSQL/Drizzle; computes GST/TDS/Form 3CD figures deterministically and masks PAN/GSTIN/TAN before outbound LLM calls.
 - **[skillify](https://github.com/Adiiii-i/skillify)** — Resume-to-JD scorer (`pdfplumber`, taxonomy-based skill matching, overlapping date merging, SQLite cache) with a FastAPI backend and React UI.
 - **[prepify](https://github.com/Adiiii-i/prepify)** — Mock interview and PDF study app using FastAPI, ChromaDB, Groq, Vapi, and React.
-- **[AtherX](https://github.com/Adiiii-i/AtherX)** — Ephemeral chat with in-browser Web Crypto (`AES-256-GCM`) encryption and URL-hash key sharing over a Socket.IO relay.
-- **[VigilOS](https://github.com/Adiiii-i/VigilOS)** — Experimental YOLOv8 COCO object (`knife`, `scissors`, `bottle`, `fork`) and MediaPipe face-occlusion prototype with SQLite/CSV logging.
 
 ### Contact
 
